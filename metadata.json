@@ -1,0 +1,6 @@
+{
+  "name": "PoissonFoot",
+  "description": "Analyse statistique des matchs de football et calcul des scores exacts probables par loi de Poisson avec l'API Football-Data.org v4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

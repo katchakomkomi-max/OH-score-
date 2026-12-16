@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">PoissonFoot</string>
+    <string name="app_subtitle">Analyse statistique &amp; scores exacts</string>
+    <string name="settings_title">Paramètres API</string>
+    <string name="settings_api_key_label">Clé API Football-Data.org v4</string>
+    <string name="settings_api_key_hint">Collez votre jeton X-Auth-Token ici</string>
+    <string name="settings_save">Enregistrer</string>
+    <string name="settings_reset">Réinitialiser</string>
+    <string name="settings_close">Fermer</string>
+    <string name="refresh">Actualiser</string>
+    <string name="legal_disclaimer">Analyses statistiques basées sur les performances passées - Résultats non garantis</string>
+    <string name="prob_home_short">1</string>
+    <string name="prob_draw_short">X</string>
+    <string name="prob_away_short">2</string>
+    <string name="top_scores_title">Top 3 scores exacts</string>
+    <string name="over_2_5_label">Plus de 2,5 buts</string>
+    <string name="btts_label">Les 2 équipes marquent</string>
+    <string name="expected_goals_label">Buts attendus (xG)</string>
+    <string name="missing_key_title">Clé API requise</string>
+    <string name="missing_key_body">Ajoutez votre clé gratuite Football-Data.org v4 dans les paramètres ou via FOOTBALL_DATA_API_KEY pour charger les vrais matchs et le classement en direct.</string>
+    <string name="open_settings">Configurer la clé API</string>
+</resources>
